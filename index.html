@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Derma Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="announcement-bar">
+      <span>Refined Skincare, Backed by Science</span>
+      <span>Silver Ritual Collection / Launching This Season</span>
+    </div>
+
+    <header class="site-header">
+      <a href="#" class="logo">ATELIER DERMA</a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#hero">Home</a>
+        <a href="#products">Products</a>
+        <a href="#expert">Expert</a>
+        <a href="#benefits">Offers</a>
+        <a href="#texture">Texture</a>
+        <a href="#ugc">UGC</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#membership">Membership</a>
+      </nav>
+      <div class="header-tools">
+        <a href="#">Search</a>
+        <a href="#">Account</a>
+        <a href="#">Bag</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="hero">
+        <div class="hero-banner">
+          <div class="hero-image">
+            <img
+              class="hero-photo"
+              src="https://images.unsplash.com/photo-1764694071462-db50e50a3925?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=2200"
+              alt="Luxury silver skincare products in a cool studio composition"
+            />
+          </div>
+
+          <div class="hero-overlay">
+            <p class="eyebrow">Volume 01 / Silver Ritual</p>
+            <h1>Quiet luxury for modern skin.</h1>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#products">Shop The Line</a>
+              <a class="button button-secondary" href="#expert">Expert Review</a>
+            </div>
+          </div>
+
+          <div class="hero-floating-card">
+            <span>Seasonal Launch</span>
+            <p>Silver Ritual Collection</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-products section-shell" id="products">
+        <div class="product-section-head">
+          <div>
+            <p class="eyebrow">Section 04 / Featured Products</p>
+            <h2>Bestsellers</h2>
+          </div>
+          <a class="view-all-link" href="#">View All <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-art">
+              <span class="product-badge">Bestseller</span>
+              <button class="wishlist-button" type="button" aria-label="Add Multi-Repair Silver Serum to wishlist">♡</button>
+              <div class="authority-badge authority-badge-dark">
+                <span>Clinical</span>
+                <strong>Review</strong>
+              </div>
+              <img
+                class="product-photo"
+                src="https://images.unsplash.com/photo-1764694071462-db50e50a3925?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1400"
+                alt="Silver skincare product set"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-meta">
+              <h3>Multi-Repair Silver Serum</h3>
+              <div class="product-rating" aria-label="Rated 4.8 out of 5 stars">
+                <span>★★★★★</span>
+                <em>4.8 (2707)</em>
+              </div>
+              <p>Barrier Repair, Smooths, Refines</p>
+              <div class="product-footer">
+                <div class="price-stack">
+                  <s>$96 USD</s>
+                  <strong>$74 USD</strong>
+                </div>
+                <div class="size-options">
+                  <a href="#">30ml</a>
+                  <span>60ml</span>
+                </div>
+              </div>
+              <a class="cart-button" href="#">Add To Cart</a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-art">
+              <span class="product-badge">Bestseller</span>
+              <button class="wishlist-button" type="button" aria-label="Add Restorative Night Cream to wishlist">♡</button>
+              <div class="authority-badge authority-badge-line">
+                <span>Derm</span>
+                <strong>Tested</strong>
+              </div>
+              <img
+                class="product-photo"
+                src="https://images.unsplash.com/photo-1764694071531-008332b61f43?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200"
+                alt="Silver skincare spray bottle"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-meta">
+              <h3>Restorative Night Cream</h3>
+              <div class="product-rating" aria-label="Rated 4.6 out of 5 stars">
+                <span>★★★★☆</span>
+                <em>4.6 (1845)</em>
+              </div>
+              <p>Cushions, Restores, Comforts</p>
+              <div class="product-footer">
+                <div class="price-stack">
+                  <s>$102 USD</s>
+                  <strong>$82 USD</strong>
+                </div>
+                <div class="size-options">
+                  <a href="#">50g</a>
+                  <span>100g</span>
+                </div>
+              </div>
+              <a class="cart-button" href="#">Add To Cart</a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-art">
+              <span class="product-badge">Bestseller</span>
+              <button class="wishlist-button" type="button" aria-label="Add Micro Essence Mist to wishlist">♡</button>
+              <div class="authority-badge authority-badge-seal">
+                <span>Barrier</span>
+                <strong>Safe</strong>
+              </div>
+              <img
+                class="product-photo"
+                src="https://images.pexels.com/photos/6767776/pexels-photo-6767776.jpeg?cs=srgb&dl=pexels-misolo-cosmetic-2588316-6767776.jpg&fm=jpg"
+                alt="Minimal skincare bottle with dropper"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-meta">
+              <h3>Micro Essence Mist</h3>
+              <div class="product-rating" aria-label="Rated 4.5 out of 5 stars">
+                <span>★★★★☆</span>
+                <em>4.5 (1190)</em>
+              </div>
+              <p>Hydrates, Cools, Preps</p>
+              <div class="product-footer">
+                <div class="price-stack">
+                  <s>$58 USD</s>
+                  <strong>$46 USD</strong>
+                </div>
+                <div class="size-options">
+                  <a href="#">80ml</a>
+                  <span>120ml</span>
+                </div>
+              </div>
+              <a class="cart-button" href="#">Add To Cart</a>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-art">
+              <span class="product-badge">Bestseller</span>
+              <button class="wishlist-button" type="button" aria-label="Add Glycolic Refining Toner to wishlist">♡</button>
+              <div class="authority-badge authority-badge-award">
+                <span>Editor</span>
+                <strong>Award</strong>
+              </div>
+              <img
+                class="product-photo"
+                src="https://images.pexels.com/photos/2587370/pexels-photo-2587370.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Minimal skincare toner bottle"
+                loading="lazy"
+              />
+            </div>
+            <div class="product-meta">
+              <h3>Glycolic Refining Toner</h3>
+              <div class="product-rating" aria-label="Rated 4.4 out of 5 stars">
+                <span>★★★★☆</span>
+                <em>4.4 (982)</em>
+              </div>
+              <p>Evens Texture, Tone, Radiance</p>
+              <div class="product-footer">
+                <div class="price-stack">
+                  <s>$68 USD</s>
+                  <strong>$54 USD</strong>
+                </div>
+                <div class="size-options">
+                  <a href="#">100ml</a>
+                  <span>240ml</span>
+                </div>
+              </div>
+              <a class="cart-button" href="#">Add To Cart</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="expert-section section-shell" id="expert">
+        <div class="editorial-panel">
+          <div class="editorial-copy">
+            <p class="eyebrow">Section 05 / Expert Endorsement</p>
+            <h2>Dermatology-led formulas, reviewed with restraint.</h2>
+            <p class="panel-intro">
+              The expert module should feel like a refined clinical note: specific, credentialed, and visually quiet.
+            </p>
+            <div class="credential-grid">
+              <span>Dermatologist Reviewed</span>
+              <span>Barrier-first Logic</span>
+              <span>Low-irritation Design</span>
+            </div>
+            <blockquote>
+              “Every formula is assessed for daily tolerance before it is framed as performance.”
+            </blockquote>
+          </div>
+          <div class="editorial-visual">
+            <img
+              src="https://images.pexels.com/photos/5214958/pexels-photo-5214958.jpeg?auto=compress&cs=tinysrgb&w=1400"
+              alt="Dermatology expert reviewing skincare formula in a clean clinical setting"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="benefits-section section-shell" id="benefits">
+        <div class="offer-board">
+          <article class="offer-card offer-card-main">
+            <div class="offer-visual">
+              <img
+                src="https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&q=80&w=1500"
+                alt="Luxury skincare gift set in soft silver packaging"
+                loading="lazy"
+              />
+              <span class="offer-ribbon offer-ribbon-a"></span>
+              <span class="offer-ribbon offer-ribbon-b"></span>
+            </div>
+            <div class="offer-copy">
+              <p class="eyebrow">Section 06 / Refined Benefits</p>
+              <h2>Your skin-soothing gift.</h2>
+              <p>Receive a complimentary mini recovery serum with orders over $80. A quiet thank-you, not a loud discount.</p>
+              <a class="button button-secondary" href="#products">Shop Bestsellers</a>
+            </div>
+          </article>
+
+          <article class="offer-card offer-card-copy">
+            <p class="eyebrow">Member Offer</p>
+            <h3>23% off for your birthday.</h3>
+            <p>Members receive a considered birthday edit, early launch access, and routine notes throughout the season.</p>
+            <a class="button button-secondary" href="#membership">Join Membership</a>
+          </article>
+
+          <article class="offer-card offer-card-image">
+            <div class="offer-visual">
+              <img
+                src="https://images.unsplash.com/photo-1764694071462-db50e50a3925?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1400"
+                alt="Skincare products arranged as a refined complimentary gift set"
+                loading="lazy"
+              />
+              <span class="offer-ribbon offer-ribbon-c"></span>
+              <span class="offer-ribbon offer-ribbon-d"></span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="texture-section section-shell" id="texture">
+        <div class="texture-head">
+          <div>
+            <p class="eyebrow">Section 07 / Texture Experience</p>
+            <h2>Texture is translated through material samples, not warm skin-heavy imagery.</h2>
+          </div>
+          <p>
+            Warm skin imagery is kept refined by defaulting to a silver-white treatment, then revealing the original skin warmth on hover.
+          </p>
+        </div>
+        <div class="texture-card-grid">
+          <article class="texture-card">
+            <img
+              src="https://images.pexels.com/photos/3762882/pexels-photo-3762882.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Warm skin close-up showing skincare glide"
+              loading="lazy"
+            />
+            <div>
+              <h3>Fluid Glide</h3>
+              <a href="#">Explore Texture</a>
+            </div>
+          </article>
+          <article class="texture-card">
+            <img
+              src="https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Warm skin skincare application close-up"
+              loading="lazy"
+            />
+            <div>
+              <h3>Weightless Absorption</h3>
+              <a href="#">See Finish</a>
+            </div>
+          </article>
+          <article class="texture-card">
+            <img
+              src="https://images.pexels.com/photos/3997985/pexels-photo-3997985.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Warm skin and cream texture detail"
+              loading="lazy"
+            />
+            <div>
+              <h3>Measured Cushion</h3>
+              <a href="#">View Ritual</a>
+            </div>
+          </article>
+          <article class="texture-card">
+            <img
+              src="https://images.pexels.com/photos/6621334/pexels-photo-6621334.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Warm skin finish after skincare application"
+              loading="lazy"
+            />
+            <div>
+              <h3>Satin Finish</h3>
+              <a href="#">Shop Finish</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="ugc-section section-shell" id="ugc">
+        <div class="ugc-gallery">
+          <article>
+            <img src="https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg?auto=compress&cs=tinysrgb&w=900" alt="User skincare routine beside a mirror" loading="lazy" />
+            <button type="button" aria-label="Play user routine video">▶</button>
+            <div>
+              <span>Section 08 / Community Rituals</span>
+              <p>“The serum settles quickly and leaves a controlled satin finish.”</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://images.pexels.com/photos/3997993/pexels-photo-3997993.jpeg?auto=compress&cs=tinysrgb&w=900" alt="User applying skincare product in soft light" loading="lazy" />
+            <button type="button" aria-label="Play barrier recovery video">▶</button>
+            <div>
+              <span>Barrier Recovery</span>
+              <p>“My routine feels calmer without adding another heavy step.”</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://images.pexels.com/photos/6621334/pexels-photo-6621334.jpeg?auto=compress&cs=tinysrgb&w=900" alt="User showing skincare finish in warm light" loading="lazy" />
+            <button type="button" aria-label="Play skin finish video">▶</button>
+            <div>
+              <span>Skin Finish</span>
+              <p>“The glow looks polished, not oily, even after SPF.”</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://images.pexels.com/photos/7755527/pexels-photo-7755527.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Skincare products photographed in a daily routine setting" loading="lazy" />
+            <button type="button" aria-label="Play product routine video">▶</button>
+            <div>
+              <span>Morning Ritual</span>
+              <p>“The mist layers cleanly before SPF and makeup.”</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="reviews section-shell" id="reviews">
+        <div class="review-carousel" aria-label="Customer reviews carousel">
+          <article class="review-slide is-active">
+            <div class="review-slide-image">
+              <img
+                src="https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                alt="Customer using skincare in a soft neutral bathroom"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-slide-copy">
+              <p class="eyebrow">Section 09 / Review 01</p>
+              <span>4.8 / 5 Average Review</span>
+              <h2>“The finish is polished but not shiny, and the formula feels reassuringly calm.”</h2>
+              <p>Combination skin / Multi-Repair Silver Serum</p>
+            </div>
+          </article>
+          <article class="review-slide">
+            <div class="review-slide-image">
+              <img
+                src="https://images.pexels.com/photos/3997993/pexels-photo-3997993.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                alt="Customer applying skincare in clean cool light"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-slide-copy">
+              <p class="eyebrow">Section 09 / Review 02</p>
+              <span>Barrier Recovery</span>
+              <h2>“My routine feels calmer without adding another heavy step.”</h2>
+              <p>Sensitive skin / Restorative Night Cream</p>
+            </div>
+          </article>
+          <article class="review-slide">
+            <div class="review-slide-image">
+              <img
+                src="https://images.pexels.com/photos/6621334/pexels-photo-6621334.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                alt="Customer showing soft skincare finish in neutral light"
+                loading="lazy"
+              />
+            </div>
+            <div class="review-slide-copy">
+              <p class="eyebrow">Section 09 / Review 03</p>
+              <span>Verified Routine</span>
+              <h2>“The glow looks composed and satin-like, even after SPF.”</h2>
+              <p>Daily hydration / Micro Essence Mist</p>
+            </div>
+          </article>
+          <div class="review-dots" aria-hidden="true">
+            <span class="is-active"></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="membership section-shell" id="membership">
+        <div class="membership-box">
+          <div>
+            <p class="eyebrow">Section 10 / Membership Notes</p>
+            <h2>Close the homepage with a quiet invitation instead of a hard sell.</h2>
+            <p class="newsletter-note">No more than two notes per month. Expect product launches, ritual edits, and formula observations.</p>
+          </div>
+          <div class="membership-visual">
+            <img
+              src="https://images.pexels.com/photos/7709287/pexels-photo-7709287.jpeg?auto=compress&cs=tinysrgb&w=1000"
+              alt="Premium skincare membership note and product packaging"
+              loading="lazy"
+            />
+          </div>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" aria-label="Email address" />
+            <button class="button button-primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-mark">ATELIER DERMA</span>
+          <p>Quiet luxury skincare, edited with clinical restraint and silver-toned precision.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Products</h3>
+          <a href="#products">Bestsellers</a>
+          <a href="#texture">Texture Rituals</a>
+          <a href="#benefits">Gift Sets</a>
+          <a href="#membership">Membership</a>
+        </div>
+        <div class="footer-column">
+          <h3>Our Commitments</h3>
+          <a href="#expert">Expert Review</a>
+          <a href="#reviews">Verified Reviews</a>
+          <a href="#">Ingredient Standards</a>
+          <a href="#">Accessibility</a>
+        </div>
+        <div class="footer-newsletter">
+          <h3>Stay in touch</h3>
+          <p>Receive quiet product notes, routine edits, and member-first offers.</p>
+          <form class="footer-form">
+            <input type="email" placeholder="Email Address" aria-label="Footer email address" />
+            <button type="submit" aria-label="Subscribe to newsletter">→</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Atelier Derma</span>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
